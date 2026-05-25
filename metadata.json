@@ -1,0 +1,6 @@
+{
+  "name": "Disaster Response Nexus",
+  "description": "A cinematic autonomous AI disaster response operating system and command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
